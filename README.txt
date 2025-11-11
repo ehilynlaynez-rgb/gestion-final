@@ -1,0 +1,1 @@
+Este es el paquete completo del Sistema de Gestión de Aulas listo para subir.
